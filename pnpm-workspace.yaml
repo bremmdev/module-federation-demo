@@ -1,0 +1,4 @@
+# list of packages in the workspace so pnpm can treat them as a single project
+packages:
+  - "host"
+  - "testimonials"
